@@ -1,0 +1,243 @@
+{
+  "brand": {
+    "name": "StudyZax",
+    "short": "SZ",
+    "tagline": "Batches & Mock Tests"
+  },
+  "config": {
+    "adminPass": "Uml0aWtAMjAwMQ==",
+    "monetization": {
+      "enabled": false,
+      "adLink": "",
+      "durationHours": 24
+    }
+  },
+  "courses": [
+    {
+      "id": "crs_sample1",
+      "title": "GK Toppers 5.0",
+      "subtitle": "Polity & Economy Foundation",
+      "tag": "GS / Polity",
+      "thumb": "images/screenshot2.png",
+      "dataFile": "data/batches/gk_toppers.json",
+      "subjectCount": 3,
+      "lectureCount": 49
+    },
+    {
+      "id": "crs_cpzafajhl",
+      "title": "Maths Toppers 5.0",
+      "subtitle": "Arithmetic & Advance Maths",
+      "tag": "Quant / Maths",
+      "thumb": "images/screenshot1.png",
+      "dataFile": "data/batches/maths_toppers.json",
+      "subjectCount": 2,
+      "lectureCount": 52
+    },
+    {
+      "id": "crs_reasoning60",
+      "title": "Reasoning by Piyush sir",
+      "subtitle": "30 Chapters • Complete Verbal & Non-Verbal",
+      "tag": "Reasoning",
+      "thumb": "images/images.jpg",
+      "dataFile": "data/batches/reasoning_piyush.json",
+      "subjectCount": 1,
+      "lectureCount": 130
+    },
+    {
+      "id": "crs_oficrj79k",
+      "title": "English Achievers 9.0 Batch",
+      "subtitle": "Complete Grammar Mastery",
+      "tag": "English",
+      "thumb": "images/rani_mam.jpg",
+      "dataFile": "data/batches/english_rani.json",
+      "subjectCount": 1,
+      "lectureCount": 64
+    },
+    {
+      "id": "crs_m95el37ph",
+      "title": "English Special 12.0 Batch",
+      "subtitle": "37 Chapters • Grammar, Vocab & Comprehension",
+      "tag": "English",
+      "thumb": "images/aman_sir.jpg",
+      "dataFile": "data/batches/english_aman.json",
+      "subjectCount": 1,
+      "lectureCount": 290
+    },
+    {
+      "id": "crs_rb6w0p922",
+      "title": "Spartan Foundation 2027 Batch",
+      "subtitle": "1 Subject • 14 Video Classes & Notes",
+      "tag": "Quant / Maths",
+      "thumb": "images/thumb_crs_rb6w0p922.jpg",
+      "dataFile": "data/batches/crs_rb6w0p922.json",
+      "subjectCount": 1,
+      "lectureCount": 14
+    },
+    {
+      "id": "crs_opa1cox6m",
+      "title": "GK Batch 4.0",
+      "subtitle": "7 Subjects • 90 Video Classes & Notes",
+      "tag": "GS / GK",
+      "thumb": "images/studyzax-logo.jpg",
+      "dataFile": "data/batches/crs_opa1cox6m.json",
+      "subjectCount": 7,
+      "lectureCount": 90
+    },
+    {
+      "id": "crs_lc3qmhul6",
+      "title": "Ultra Calc 5.0 Batch",
+      "subtitle": "1 Subject • 36 Video Classes & Notes",
+      "tag": "Quant / Maths",
+      "thumb": "images/thumb_crs_lc3qmhul6.jpg",
+      "dataFile": "data/batches/crs_lc3qmhul6.json",
+      "subjectCount": 1,
+      "lectureCount": 36
+    },
+    {
+      "id": "crs_7m2ziuv9s",
+      "title": "Nirman Mathematics Batch 2027",
+      "subtitle": "1 Subject • 41 Video Classes & Notes",
+      "tag": "Quant / Maths",
+      "thumb": "images/thumb_crs_7m2ziuv9s.jpg",
+      "dataFile": "data/batches/crs_7m2ziuv9s.json",
+      "subjectCount": 1,
+      "lectureCount": 41
+    },
+    {
+      "id": "crs_pw303v21n",
+      "title": "Nirman Science Foundation 2026-27 Batch",
+      "subtitle": "4 Subjects • 180 Video Classes & Notes",
+      "tag": "Science",
+      "thumb": "images/thumb_crs_pw303v21n.jpg",
+      "dataFile": "data/batches/crs_pw303v21n.json",
+      "subjectCount": 4,
+      "lectureCount": 180
+    },
+    {
+      "id": "crs_g0izwswkv",
+      "title": "Railway Super 100 Batch",
+      "subtitle": "Coming Soon • Launching Shortly",
+      "tag": "Railway",
+      "thumb": "images/thumb_crs_g0izwswkv.jpg",
+      "dataFile": "data/batches/crs_g0izwswkv.json",
+      "subjectCount": 1,
+      "lectureCount": 0,
+      "comingSoon": true
+    },
+    {
+      "id": "crs_h3pkz5l1i",
+      "title": "Champoin 5.0 Batch",
+      "subtitle": "1 Subject • 22 Video Classes & Notes",
+      "tag": "Foundation",
+      "thumb": "images/thumb_crs_h3pkz5l1i.jpg",
+      "dataFile": "data/batches/crs_h3pkz5l1i.json",
+      "subjectCount": 1,
+      "lectureCount": 22
+    },
+    {
+      "id": "crs_y98bexhdk",
+      "title": "Maths Special VOD 9.0 Batch",
+      "subtitle": "Coming Soon • Launching Shortly",
+      "tag": "Quant / Maths",
+      "thumb": "images/thumb_crs_y98bexhdk.jpg",
+      "dataFile": "data/batches/crs_y98bexhdk.json",
+      "subjectCount": 1,
+      "lectureCount": 0,
+      "comingSoon": true
+    },
+    {
+      "id": "crs_kmssiqzvw",
+      "title": "Maths SPL 48 By Rakesh Yadav",
+      "subtitle": "2 Subjects • 110 Video Classes & Notes",
+      "tag": "Quant / Maths",
+      "thumb": "images/thumb_crs_kmssiqzvw.jpg",
+      "dataFile": "data/batches/crs_kmssiqzvw.json",
+      "subjectCount": 2,
+      "lectureCount": 110
+    },
+    {
+      "id": "crs_jfs1q4sg2",
+      "title": "SSC Pratham Foundation Batch",
+      "subtitle": "1 Subject • 0 Video Classes & Notes",
+      "tag": "Foundation",
+      "thumb": "images/thumb_crs_jfs1q4sg2.jpg",
+      "dataFile": "data/batches/crs_jfs1q4sg2.json",
+      "subjectCount": 1,
+      "lectureCount": 0
+    },
+    {
+      "id": "crs_yg0u3jx3z",
+      "title": "Samudra Manthan Vocabulary Batch",
+      "subtitle": "Coming Soon • Launching Shortly",
+      "tag": "English",
+      "thumb": "images/studyzax-logo.jpg",
+      "dataFile": "data/batches/crs_yg0u3jx3z.json",
+      "subjectCount": 1,
+      "lectureCount": 0,
+      "comingSoon": true
+    },
+    {
+      "id": "crs_qr6dg5qiw",
+      "title": "Mains Practice Batch 2026",
+      "subtitle": "Coming Soon • Launching Shortly",
+      "tag": "Foundation",
+      "thumb": "images/thumb_crs_qr6dg5qiw.png",
+      "dataFile": "data/batches/crs_qr6dg5qiw.json",
+      "subjectCount": 1,
+      "lectureCount": 0,
+      "comingSoon": true
+    },
+    {
+      "id": "crs_9save2cit",
+      "title": "Maths Special VOD 8.0",
+      "subtitle": "1 Subject • 0 Video Classes & Notes",
+      "tag": "Quant / Maths",
+      "thumb": "images/thumb_crs_9save2cit.jpg",
+      "dataFile": "data/batches/crs_9save2cit.json",
+      "subjectCount": 1,
+      "lectureCount": 0
+    },
+    {
+      "id": "crs_2qidub268",
+      "title": "Reasoning Toppers 5.0",
+      "subtitle": "Coming Soon • Launching Shortly",
+      "tag": "Reasoning",
+      "thumb": "images/thumb_crs_2qidub268.jpg",
+      "dataFile": "data/batches/crs_2qidub268.json",
+      "subjectCount": 1,
+      "lectureCount": 0,
+      "comingSoon": true
+    },
+    {
+      "id": "crs_e1rpb0rxd",
+      "title": "English Toppers 5.0",
+      "subtitle": "Coming Soon • Launching Shortly",
+      "tag": "English",
+      "thumb": "images/studyzax-logo.jpg",
+      "dataFile": "data/batches/crs_e1rpb0rxd.json",
+      "subjectCount": 1,
+      "lectureCount": 0,
+      "comingSoon": true
+    }
+  ],
+  "testFolders": [
+    {
+      "id": "tsub_polity",
+      "title": "Polity Tests",
+      "count": 23,
+      "badge": "GS"
+    },
+    {
+      "id": "tsub_6w2g7w6uj",
+      "title": "Economy",
+      "count": 13,
+      "badge": "GS"
+    },
+    {
+      "id": "tsub_r395bc0e2",
+      "title": "Mathematics",
+      "count": 25,
+      "badge": "Maths"
+    }
+  ]
+}

@@ -1,0 +1,2413 @@
+{
+  "courseId": "crs_pw303v21n",
+  "subjects": [
+    {
+      "id": "sub_8khufkh4i",
+      "title": "Biology",
+      "chapters": [
+        {
+          "title": "Intro",
+          "lectures": [
+            {
+              "id": "cls_2dfm28ogf",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cbe424ecba5f25197e57",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/14R2jY6xoAs6kVnzybwg5ejW9nnIGRqdg/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Nutrition",
+          "lectures": [
+            {
+              "id": "cls_3lfl8jo7o",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cbe424ecba5f25197e59",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1DvXikSOlq2mquIXF37K31zZ6wKE6oGH2/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_hb4oaecsi",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cbe424ecba5f25197e58",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1fNhrTg6KajWDgQXCbaVJE2vdjyT6WD1P/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_4wwpsp8s0",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cbe424ecba5f25197e5b",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1XcSf8N8YUmGrJksXSnN4PD6yYxpo4t4x/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_qoer97nwq",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd7324ecba5f25197e6e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/14VmLKUrmtGyRgEFY0_WhnWhykzRjInYD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_xw7k54crz",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd7324ecba5f25197e6d",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/15WoTKob3TW8RCoOMNkD8D9kIFrDTbfqY/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Digestive System",
+          "lectures": [
+            {
+              "id": "cls_befxxvl9d",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd6f24ecba5f25197e6a",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1S7HuQqauojqND_GFJ9gY_7sn7fcDLM9Y/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_zg81d2fl3",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd6b24ecba5f25197e66",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/16tpujBD6dQuYY4zQHCQEjmVW71YzToQb/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_xwnn50drl",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd6b24ecba5f25197e69",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1FBRCrXXvDj0eIloWSaUEI8BjuX5zXtEx/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Blood",
+          "lectures": [
+            {
+              "id": "cls_5pw477xli",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd6a24ecba5f25197e61",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1YCYq0bOymEr9kxuGG8rcAD-T01JGiNov/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_qmvltxrvt",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd6a24ecba5f25197e62",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1X-pg0JtWyBQpOLcSqnEQLwWm7NQHsEA8/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Circulatory System",
+          "lectures": [
+            {
+              "id": "cls_p6bbq1582",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd6a24ecba5f25197e63",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1iJOkUmCPpqDXOasgwn7W8c0BIZ6xpIlU/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_r66oi1lwm",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16cd6a24ecba5f25197e60",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/18WNBtAPO0BtxtCfAWTZgvxmhD2ZdQsnY/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_foqmbn6c1",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d21724ecba5f25197e86",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1HAm7i0HSYr-910U92tpWBbBbg0scBp4I/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Excretory System",
+          "lectures": [
+            {
+              "id": "cls_fmjq8hi4l",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d20524ecba5f25197e81",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1b7IfuLtJIsk5Mo_OJ9OqlRgH2V836XoC/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_i3ufoy0qh",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d20524ecba5f25197e82",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/18oX60P3YpgwJ6NhQ-052DGMZICaclBxB/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_4lf4m9j9o",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d20524ecba5f25197e80",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1qm-ljcWRn4E88XTZKd54Bm2rhjginQOS/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Nervous System",
+          "lectures": [
+            {
+              "id": "cls_1xl6apoff",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d20324ecba5f25197e7e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/14kM9CoGe6pLM_47chyIcvvs7ji_yHH2w/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_r6cr354hw",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d1f824ecba5f25197e74",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1W6X1e0VjRNncsjQdWArC4uDI8oQBGJlE/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_qvjt1fm4e",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d1f824ecba5f25197e75",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Kh2hI8smVU8NgbniZ3K7koqtu4u5tK7c/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Endocrine System",
+          "lectures": [
+            {
+              "id": "cls_htgi05yoy",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d1f924ecba5f25197e76",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/15LnWMNeBMZOCB-Ft90Arqob-ygRYQ0-m/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_b07mepyke",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d1f824ecba5f25197e73",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/10NNGAfl-QYQQ3DD9qajuEhcas6LLoOil/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_v80lyafe2",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d1f824ecba5f25197e72",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1t3GwtEVfnoeD-FHhU9J3T6iIEeDLzXRD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_7jnd9qfsy",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16d1f924ecba5f25197e77",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1aXKdvwpo6LkaRWcgm9preHyrjA8lEVMH/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Cell",
+          "lectures": [
+            {
+              "id": "cls_xqqbcdoy5",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da2224ecba5f25197ee2",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_Mc7Z9bdowdI2PE38LYhnNYV5JvAgTvI/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_l59vlfvn8",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da1824ecba5f25197ed4",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_PARD3IxnbSWRD724cbogZIN9K5szb3X/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_8zf9k5m3b",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da1824ecba5f25197ed9",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1qfDW6Shl5Ved1HNRVmsgy9ukz962_8bb/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_9e48tgv8w",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da1824ecba5f25197ed6",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1kb0NU1fz5sV2mwQqmF9sAQZaFDSdBhMy/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_nxq4gah8q",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da1824ecba5f25197ed8",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1uvfdXQgc97eVvCgEeA864LKuSjYL4zw1/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_suegq1cjx",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da1824ecba5f25197ed7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1OjdqiqoLpGUj4884gYj1JjCMhp0fw0_A/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_x7s2cryfq",
+              "title": "Class - 7",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da1824ecba5f25197ed5",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Lcntyyxd15foaUpLh8O8-oSXYf6n00vR/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_xaiclhi6o",
+              "title": "Class - 8",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddb124ecba5f25197f18",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1B5epqS3evO8Syf6doOugi87Fd32WFWuS/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_0w1u2fnni",
+              "title": "Class - 9",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddc024ecba5f25197f1f",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1hbhQ-OoCy4kPC2vKU3rvtp-gBSEaVfOK/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Respiratory System",
+          "lectures": [
+            {
+              "id": "cls_e4p9rdsmq",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da2224ecba5f25197ee0",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1rdcGWXm4s2BWOpQGl5zNQ7lzDTiPPDob/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_i6321zr8k",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da2224ecba5f25197ee3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1uNYw8-ky6rBomBbDSxOO71nRfGZKA3f3/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_w97xoqx2y",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16da2224ecba5f25197ee1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1aFWSjrUBvzwCy2_nNIhMj-m5cbkg2Qqj/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Tissue",
+          "lectures": [
+            {
+              "id": "cls_iq7ulwjd0",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddb124ecba5f25197f15",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1rj35csgzScfud9zOO3YPlYN5ZwfVgAc6/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_tiqkhfq7t",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddb124ecba5f25197f16",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1I4HKNa6GCoU81A2wXGDISAJ-egSZb_qN/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_ewra4o693",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddb124ecba5f25197f13",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1N-_TQQJxQoKafCxzcruC4binHu88PBj8/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_tw7r6gvft",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddb124ecba5f25197f14",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1q5Z9eCft7x-A3UoImUnMyfv5v9m7D4Z8/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_gn07tihrt",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddb124ecba5f25197f17",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1RAidjtTE0CGvNptp-zw_bbctQu84lLa1/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_wxsbj7ir1",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b16ddc224ecba5f25197f20",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1u70KnzvF7wmcZj1oAqh2UbhnOfdYWpAE/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Food Resources",
+          "lectures": [
+            {
+              "id": "cls_28iwyuqu2",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a69fac2b4826f12a7317",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1LKrYiW1U72QxCBRhNptZekjVlnAuMZY3/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_otjd9uxcv",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a67cac2b4826f12a7312",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/13E5tSEIA-HxWq26CGMDag1-eU4chTCfO/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3q4nitcru",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a67bac2b4826f12a7311",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1vbZ3iqDhOh-QnVfG645FX0fYx-ImcPbZ/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_v9yxlh7xm",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a67bac2b4826f12a7310",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1OoFoxD8bZE987tH22OOqnpktvTxFvbuA/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_l6vr7pc0v",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a67bac2b4826f12a730b",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1iHpdtIeFZvQ8OYeWLe_Y-orqRd4DHgZG/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_5vi2mo03a",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a67bac2b4826f12a730c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1E3P2Pkgni8MJb5HIo8HOtdLf8OICcTs9/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Reproduction",
+          "lectures": [
+            {
+              "id": "cls_tpr3uspzi",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8fdac2b4826f12a73e6",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Nlx_1d6VYE41O346PIUu-O0FH5efpOpZ/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_d47hmxpcy",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8fcac2b4826f12a73e0",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1stkkNTXhEk8_U8BXEsCOq1cbjeB2ZJvr/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_t9ivn23ke",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8fcac2b4826f12a73e2",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1HKYpxQrEUPhkZMAQUJnZ0DM1AatpxrSm/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_m8vfy35xr",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8fcac2b4826f12a73e1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/13CE79_eakRAIIWGX4eLvwbIpWQ0YlNN-/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_v28vlix5b",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8e9ac2b4826f12a73d8",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1s8zU9GRHJkYnPLbodEbk1_zbIob_T4No/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_hqqlfzshf",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8e9ac2b4826f12a73da",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1jlaGHmp-uoP6_sNYB85EynjuNuPLnWSN/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_cwjnij0xg",
+              "title": "Class - 7",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8e9ac2b4826f12a73d7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1TvJ8YbbaAQfDs_Gz8qYp06UrUoE7tt9N/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_awlaf87yz",
+              "title": "Class - 8",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17a8e9ac2b4826f12a73d9",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1dZLjvaj0mDH8wMGwju3e5y94NR7bulHr/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Heredity",
+          "lectures": [
+            {
+              "id": "cls_uxdso8cdw",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ac32ac2b4826f12a74d2",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1VSrbYG0zsYqZhTyyGlfrJ07cEvoHPOnA/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_y8lc7ljpr",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ac33ac2b4826f12a74d3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1xJ1pg-TnUGOk_DTU3iYnRPwmR4w2SfCY/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_h19v1k1c6",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ac32ac2b4826f12a74d1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ckYzGIIrWH5WzMMI8i_PazjHaSa-iK50/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Classification of Organisms",
+          "lectures": [
+            {
+              "id": "cls_plbjuxrr6",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae4bac2b4826f12a7531",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ZLqOxLR9C-GH_8qeeMMQ-evuAladyBZU/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_qp6ymfbmw",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae4bac2b4826f12a7532",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1nePNmBhAagXlwPMe3Py37o99d_mgq84_/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_idxvtkg5y",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae33ac2b4826f12a752d",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ul86eblWQszhaSULXYQ9o80_gslDY_-Z/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_9tel0grpl",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae33ac2b4826f12a752c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/16bF6MoOUaWYm45ErtG02XdzIPDbPF1i6/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_f45qef8jd",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae32ac2b4826f12a7528",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_zVXdyD3RrDhN_g0gGxq5k85Fn0JbczB/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_tj4d3tt4q",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae32ac2b4826f12a7526",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1RGLFbpzYcaNkYyfvMkNxmCkpW8-PavSD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_83gfs1lva",
+              "title": "Class - 7",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae32ac2b4826f12a7527",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1VNuZgTMoi4CL1hw642DoNKLFLCtctt74/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3nslodh8r",
+              "title": "Class - 8",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b17ae32ac2b4826f12a7525",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Mo07x9-Dtek3U1heCzOTm7wuXCew8iSM/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Environment",
+          "lectures": [
+            {
+              "id": "cls_ik8uqeu42",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19225d61e760ced15e45ae",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_98r6hldhf",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19225d61e760ced15e45ad",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1sfWDtEdwVwC9kMrjom7y7TaoLVagZIa4/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_cftmr0ulg",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19225d61e760ced15e45af",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1TT72Ak4nVsoI36-W5gHFEQfB_GLSbHb9/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    },
+    {
+      "id": "sub_gric67eqo",
+      "title": "Physics",
+      "chapters": [
+        {
+          "title": "Unit & Measurement",
+          "lectures": [
+            {
+              "id": "cls_ouffotmvq",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19234e61e760ced15e45b5",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1sVFXaL_44OX2T8s9xmi2awbkKxI24uYe/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_xr5m3yr97",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19234e61e760ced15e45b4",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1nafhyaDp58hzOcan4EG65wbhTlKCSqPD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_xkd11scdp",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19234f61e760ced15e45b7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1nafhyaDp58hzOcan4EG65wbhTlKCSqPD/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Motion",
+          "lectures": [
+            {
+              "id": "cls_qe1c6mmpz",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19234e61e760ced15e45b3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1lJYre_cxbHjLOxcv7us_1tNyPOC-3PCB/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_1kcz49r5v",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19234f61e760ced15e45b6",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Fm9UaQl14-ZhZUehT66-GGDxUM8jEFd6/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_ckmgpb5ab",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19234f61e760ced15e45b8",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_afC7Ykia5lb0YxESUjC2RpvjYFnQJv5/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_4xmra1k4g",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19235861e760ced15e45bf",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1xLTx0kc23Kqi1y1RCDneHdnVaYJ4vnq1/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_n8twqg3z4",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19235961e760ced15e45c0",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/177MYFg_fW6qa3c_Lt6d9k_JhsYsfnjA9/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Force & Law of motion",
+          "lectures": [
+            {
+              "id": "cls_6kyw2vlru",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19235961e760ced15e45c2",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1wQdHMjO-hKYbP1yKauKolAvrYD6m60AT/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_s6o6xtn19",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19235961e760ced15e45c1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ozi4fMfMhvngjG9UsZ6FkO8bYxF_Lnyq/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_6p0z6t1ib",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19236e61e760ced15e45c7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1YBXIov3pExmD5poRfjVBGP2RLHSb8qHM/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Gravitation",
+          "lectures": [
+            {
+              "id": "cls_8i7huinut",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19251061e760ced15e45ce",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1z8baqVs7-z3pQVwROsddxrHoz5Agrvkn/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_t2zl38lru",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19250f61e760ced15e45cd",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1zsQUHzFONbUNWMYkPeaoT7_f_8Tkgr3j/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_hh8mfawg7",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19250f61e760ced15e45c9",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1FexHpft_cPzoRXT5GqeDlGXcOKGQvpZ_/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_d90yhtdm5",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19250f61e760ced15e45cc",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1FW6Bx6zdlt-b4bPt6AX0ykf7ZHIKnWA_/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_vwlmc6hv3",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19250f61e760ced15e45cb",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/13VVOqUWWWVexLrA1BjgnRg2jc86ThKWG/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Work Energy & Power",
+          "lectures": [
+            {
+              "id": "cls_xtbv51kwx",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19250f61e760ced15e45ca",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1WM6bhTjPDKbfNZLAz9PLk24Vq04vqaid/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3pvphczgq",
+              "title": "Clsas - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19251861e760ced15e45d5",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1BF3F2djfw9clAW0ovSU9BmDsRJhUV8DL/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_b28g8c81d",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19251861e760ced15e45d7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Oztz0py3FEX7pgUv09jpDZBOCV-pEp4C/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_m0twjgiwn",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19251861e760ced15e45d6",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1wMdwaoSxt0S7CMcru6rIE5ib9RxCtIxe/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Reflection of Light",
+          "lectures": [
+            {
+              "id": "cls_5rv2j7xy4",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19252f61e760ced15e45dd",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1XIwbVmcDMj877u-P8CIGUT_wq31ZhccM/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_kdkp379rm",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19252f61e760ced15e45e0",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Pb8YBy4xDlp2o6KNDd18YBlSzCjsxcIi/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_896prphve",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19252f61e760ced15e45df",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1YVhaWjnGe0Gwrf_0FoPuiAyAiu9LOzS4/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_fyfqge0aq",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19252c61e760ced15e45db",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1nXarGuojDQe0nGsi9OTO-9l1aaRdC1JO/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_g77noc5q2",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19252f61e760ced15e45de",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1-D9Etqon5uzigQW1bcGGwl3oRA7Y2luE/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_0ob6y3etj",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19253061e760ced15e45e1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/14zIER1WS2ses_kscciNKfzgjelEWJfob/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Refraction of Light",
+          "lectures": [
+            {
+              "id": "cls_33cop5ezf",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19253161e760ced15e45e2",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/15AaOepJNjzkJcd7OKk8-F0vEMm6Q90tP/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_6jqpmyil4",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19255461e760ced15e45e7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/12NBNIoyilBX3JPXhxgwf3VAby1-XF1GA/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_4yfuefwct",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19255461e760ced15e45e8",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1aQ8MLuek2YUymP_zTTV6WQp8r53yPNu6/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_0y4g98a45",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19255461e760ced15e45e9",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Ba1ds38lLzMnsSvpbuUymHMHlYP7hb8w/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3v630kujg",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19255961e760ced15e45ec",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1OgYaZQEg1fD2S4MeLtd9HFIGTBziCV_9/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_ka7ql1k9n",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19255a61e760ced15e45ed",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1v6vV1S2xfIJkR_4deas5AWS9EP5HyB4X/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Human Eye",
+          "lectures": [
+            {
+              "id": "cls_gctunky47",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19256261e760ced15e45f4",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1rMl5TIcL-gJBDHTx0LI3Cdeuw9Orehx7/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_l2ws18d9j",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19256261e760ced15e45f3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/13wRxs_7J6pfcAZcyNcFb_gzOm2hvfrd0/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Prism",
+          "lectures": [
+            {
+              "id": "cls_l8ufm3pbm",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19256361e760ced15e45f5",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/16N88aDmfGkv7v6DHxgIyM3y4pCoeIvL8/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_66fvjc16f",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19256361e760ced15e45f6",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1uE68dP2TY0ER_bhMwD0Mel2Rguxy8N4D/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Sound",
+          "lectures": [
+            {
+              "id": "cls_78m1bpm80",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19259061e760ced15e45fb",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1uvMWiXFgdOcq2DFVJwVYLRA74wQX_l5e/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_znooj1eb8",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19259561e760ced15e45fe",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1D-KCr14lWIlddKPEBn2vxiNUSqPr_gPh/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_gy8l6lv33",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19259561e760ced15e45fc",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/154U5pYhX62ZE1RSpc9PouOymMOeXHwFd/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_bxnw29nfq",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19259561e760ced15e45fd",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1TY7lR6ByC5G1R4OHkmTG4yxtueR4tMeZ/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3c5xd9was",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19259561e760ced15e45ff",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ZywRES90ZRCBE5EcZD5RlVLeGOGZFKd1/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Electricity",
+          "lectures": [
+            {
+              "id": "cls_6m2xlp13v",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925af61e760ced15e4606",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/179M_d2YMmtSHfnbNDvjrG_kIue_PYBGq/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_acifg7vyd",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925af61e760ced15e4605",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/15qflBorRb_iHxahh1wW3_ogN11-hODvV/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_x15647xx7",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925b061e760ced15e460a",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1DanDfzPIxWk3WoMlQ0RLRNJVrlTnldYA/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_2ze25zw5a",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925af61e760ced15e4609",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/19CHBhTdOFUWMbs1Es4MIHpGoPL4rRrzg/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_uav7dmpi7",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925af61e760ced15e4608",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1hansgCc8YV7YdZ96JAwAksMNEzvRr_is/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_k3hjgalt8",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925af61e760ced15e4607",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1X16O-yPfSJzPvt2uGVYJRKEvp2qt9VV9/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Magnetic Effect of Electric Current",
+          "lectures": [
+            {
+              "id": "cls_8f47up413",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925d161e760ced15e4611",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1IY4naik6IjopW83latdowHRcd0sdbX3H/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_cl1a5v9ig",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925d261e760ced15e4612",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1LXiTde795f1Ua_WCQiCVPBA4iiGO-F_W/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_z5lng93j3",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925d461e760ced15e4614",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Py6i9GmO7RbLvLklt0lp__LwKS9zCih6/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_qjjifd9et",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925d461e760ced15e4615",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1QdPd-eLZUKAArtdYzV8y28VY-UEdyD1O/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Earth",
+          "lectures": [
+            {
+              "id": "cls_90uqiny2s",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925d661e760ced15e4617",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1bLUblliBZZmrgmReI9YhHyHAU-Y3omww/view?usp=sharinghttps://drive.google.com/file/d/1bLUblliBZZmrgmReI9YhHyHAU-Y3omww/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_kimvvuyj8",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925d761e760ced15e4618",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_n81b9xomp_BHazYz7FBLE96_z1tPTMS/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_4c9cgll6x",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925d761e760ced15e4619",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1EbzDzgVuHUP6eLda7GejzzKNd_M5Wr4P/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_pv2lt8a12",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1925dc61e760ced15e461e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1R3Q_ngxrnKapI9xA841LEXAHwfN-d-hE/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_xyjnehic9",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19260861e760ced15e4621",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1AtjsMZQX4-81Na4QlnSKx0rtV7cL-_e7/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_tlvy95k7e",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b19260861e760ced15e4620",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1YZOdxDeIpwxwXBs9Z0uKu0VyNYUi1_TM/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    },
+    {
+      "id": "sub_teia66c7f",
+      "title": "Chemistry",
+      "chapters": [
+        {
+          "title": "Matter",
+          "lectures": [
+            {
+              "id": "cls_96sr2bnae",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb545ebbdb2fa5e15405",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/10aBilIMbPjGJtZ4R44qb-xMoMOGL7Kqs/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_03syp99xf",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb535ebbdb2fa5e15401",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1HLxZjcOJidcpQet0AUrNi7TfOS5N1sG-/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_simfoigzg",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb545ebbdb2fa5e15406",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1tJFBAAORyTsIjJg7c7mOKkVbZvmdazMN/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_j71dx9xjr",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb535ebbdb2fa5e15402",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_nCy-MgxkzN7tkjKbDYdbXLL4NZvT4CC/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Classifications of Matter",
+          "lectures": [
+            {
+              "id": "cls_r5qv62oqe",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb535ebbdb2fa5e153ff",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1lOSDdi3vpyA-JotJ5feTv4jmGFMZlX-l/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_azcd4l030",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb535ebbdb2fa5e15400",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1zysi6weJnuuc7diJX-49I0sdVbTxITLA/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_465y6lk9j",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb585ebbdb2fa5e15409",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1YNhYHvJNI-PxRPblYB9kHM6dSJdOom6L/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_ln42ubtye",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb5c5ebbdb2fa5e1540d",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1LDwKM11_ypgPcHYO4y0MnV27vFadIkJr/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Atom & Molecules",
+          "lectures": [
+            {
+              "id": "cls_sd5slymx5",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb5c5ebbdb2fa5e1540e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1zyqj1pkmOxKQI7ds1SXeNrqxLrgQY93X/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_e43w315r5",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbb625ebbdb2fa5e15411",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/11cbBdcKqksiSq7yX0Ep18jXG8260HPNx/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Structure of Atom",
+          "lectures": [
+            {
+              "id": "cls_xbp9ytfkr",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd2d5ebbdb2fa5e15415",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1xulYDMMOK6qElqHWgISP8jnoK-2bBFII/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_micxcrr5x",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd2d5ebbdb2fa5e15414",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/17KSYEIeATH-1JXc0RmXigIjH51FuzonZ/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_4vo3utrdp",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd2d5ebbdb2fa5e15413",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1d5HDjNsHzckOGsEfuiizqJAZInMF5eMp/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3e26l33i3",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd2d5ebbdb2fa5e15416",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1HTrFwYEsi_uRQ2dJ0NxFKt4P46-Ti9La/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_lyen9uftg",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd2d5ebbdb2fa5e15417",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1D9gFtoZJXRbuo8nJW7NZwoLNUpeMfpb-/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_x86raqr0l",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd2d5ebbdb2fa5e15418",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1-YvHQjRzHZbQhFlrKnWOpvl3l6j0E5Im/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Chemical Reactions & Equations",
+          "lectures": [
+            {
+              "id": "cls_lk50cflgx",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd475ebbdb2fa5e15422",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1435TAcvnKHkcY51wR4ncU86jDlFJabdG/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_iqddwaigg",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd475ebbdb2fa5e15421",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1U0nnFek4jXxbt90qTPmFQyFjwUSqSclD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_t5g67uf66",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd475ebbdb2fa5e1541f",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1kkgfLx7FWgPNzmVgplxSU17ZC_DiQ3kN/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_thhs5ev92",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1bbd475ebbdb2fa5e15420",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1OF9JV0E9LJ5WDY1ZHxudnSD2rkwe_jwM/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Acids, Bases and Salts",
+          "lectures": [
+            {
+              "id": "cls_o08dthmis",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d108871c3965083a2fd51",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1iCZxkttK284A3wa79SD4YtKg7x6WBEQy/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_01b3q4fux",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d108871c3965083a2fd50",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1HBF9Gi_yPRBgEUxENmXBRwZXf7YZOSbu/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_2ipf6h0f6",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d108971c3965083a2fd55",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/15JPxfIbr7tSm7BPkATjwWyKYlicaxhen/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_sqk6quth1",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d108971c3965083a2fd53",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1DUmOyWGBiX_htJA_lzIOIrb5f1eXEoOd/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_8h7wpkuhv",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d108971c3965083a2fd54",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1FT-1BkBepqUYUhCSGS_Iegl2R57H3NE6/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_xzfszclxd",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d108871c3965083a2fd52",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1kPzVwH_UeWAhEMjN3E_wEqVX1JlbTqft/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_b6vmox3cf",
+              "title": "Class - 7",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d109271c3965083a2fd5c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1435TAcvnKHkcY51wR4ncU86jDlFJabdG/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Metal and Non-Metal",
+          "lectures": [
+            {
+              "id": "cls_q1juxzd4f",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10a671c3965083a2fd60",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1fipKKiAHup42KhvFRP--mh5mL1Z1xK10/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_sz0wgfgt6",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10a671c3965083a2fd5e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/14lr24-BdJPCeHkmxCnZmzkQmsGNckj4i/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_io5cndigf",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10a771c3965083a2fd66",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1DS8cDdbvEvcZsqXel-1-xj8rIkYlIuKJ/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_987ter5el",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10a671c3965083a2fd5f",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1nDR9YqBeb3mJWd0BizlStbP1nb2IpeF7/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_kl2wcpzhy",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10a671c3965083a2fd61",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1mwLvZRKi_v5NlCgj0621UNUqdfAcdkus/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_aig95nkp1",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10a671c3965083a2fd65",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/16rrRw7CB_U-gRXmQeAolBF_bZARxswI4/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Carbon and its Compounds",
+          "lectures": [
+            {
+              "id": "cls_fsy1gdrc9",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10b871c3965083a2fd68",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/12zlUtYRozQnbaW4hthB6zhjqiQ_FulV7/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_9ef37i8lt",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10b871c3965083a2fd69",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1iO5xWIG4g3O_GEJGP0r98abFoPs4VmWd/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_7864tfcww",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10cf71c3965083a2fd6d",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1efneQ1edwRv85e1Mm705Lvdn09DzIoNW/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_olw2myvok",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10cf71c3965083a2fd6e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1u-xRYIH6uaDoDgGUjdrwnab3NerxVHUV/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_q75cbf9x5",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10d371c3965083a2fd71",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1jTxB2m687YQEH4w9KMZW8kFVxOCZb5eO/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_bfhlwyo2g",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10d471c3965083a2fd72",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ETr_Dg0yv-_fepvlxVWUA8Yfaus7zjxp/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_d4gtqs6jp",
+              "title": "Class - 7",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10d471c3965083a2fd73",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1N6xonWFvdnMYM5r6DwR6GeTE4vfLZ6xx/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_e3fyyzom0",
+              "title": "Class - 8",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10da71c3965083a2fd77",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/16YzekZGM9Fsf_KRdb58_15Jr7SnnmJYo/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_6xdeea7u5",
+              "title": "Class - 9",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10da71c3965083a2fd76",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1x8vitxho5QPNWazU9Hj2DepQqS7MXRL9/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_rvb8zoyg3",
+              "title": "Class - 10",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d10da71c3965083a2fd78",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1HvMq82MV0Hj-jwSRVx5XmLh26Blvakd0/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    },
+    {
+      "id": "sub_p8ksej8y6",
+      "title": "Top 300 Questions",
+      "chapters": [
+        {
+          "title": "Intro",
+          "lectures": [
+            {
+              "id": "cls_w8gao0iq5",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d161f71c3965083a2fda0",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Top 300 Questions",
+          "lectures": [
+            {
+              "id": "cls_xnphtrrnw",
+              "title": "Class - 1",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d161f71c3965083a2fda3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d163171c3965083a2fdac"
+                }
+              ]
+            },
+            {
+              "id": "cls_oy9px9dqj",
+              "title": "Class - 2",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d161f71c3965083a2fda2",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ALCgMZ1brjVKdxXHENlO-UowFPEXfskK/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_azfxtwiib",
+              "title": "Class - 3",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d161f71c3965083a2fda1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1p1lX-e4RLoEfZcH5BqTna6VCXZhivFQs/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_k6wx9ii08",
+              "title": "Class - 4",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d163171c3965083a2fda8",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1VKWzk-5lJ-7Mpz_vq4l8a0LRIOyoxYEG/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_rkouez006",
+              "title": "Class - 5",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d163171c3965083a2fdad",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1P-yVDAdNjFpo2zRYM0I8gSqTyCslqVB2/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3a8i0zqwr",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d163171c3965083a2fda9",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1tn28Ud7gT3_5Cv3Sf6UltDBJ0y6Cmp2f/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_thlwjgzfh",
+              "title": "Class - 7",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d163171c3965083a2fdab",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1EawH-kzk0A2e51vxyEzMrNAcIzS-XZO7/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_fk5cj548y",
+              "title": "Class - 8",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d163171c3965083a2fdaa",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1yEnVM_zVfLoS0ORtIWI5HK-w9tww9SV9/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_ccyl1fwfg",
+              "title": "Class - 9",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1d163171c3965083a2fdac",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1xHAaMG35AnI47kl3GGvm9u1NJXtXZ1gO/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    }
+  ]
+}

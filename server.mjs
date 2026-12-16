@@ -9,6 +9,8 @@ const PORT = Number(process.env.PORT) || 3001;
 const UPSTREAM = "https://studypanda.live";
 
 app.use("/studyzax-logo.jpg", express.static(path.join(process.cwd(), "public", "studyzax-logo.jpg")));
+app.get("/batches", (req, res) => res.redirect(301, "/batches/"));
+app.use("/batches", express.static(path.join(process.cwd(), "public", "batches")));
 
 // Load AroLink API key from .env
 let AROLINK_API_KEY = process.env.AROLINK_API_KEY || "";
@@ -258,7 +260,28 @@ app.use(async (req, res) => {
       }
     });
   }
-  function runAll(){ hidePlatforms(); rebrandDOM(); hookGenerateKey(); }
+  function injectBatchesFolder(){
+    if (location.pathname !== '/' && location.pathname !== '') return;
+    if (document.getElementById('sz-batches-folder')) return;
+    var grid = document.querySelector('[class*="grid"]');
+    if (!grid) return;
+    var card = document.createElement('a');
+    card.id = 'sz-batches-folder';
+    card.href = '/batches/';
+    card.style.cssText = 'display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:18px;border-radius:20px;background:linear-gradient(155deg,rgba(124,58,237,0.22),rgba(6,182,212,0.14));border:1px solid rgba(56,189,248,0.42);text-decoration:none;color:#f8fafc;box-shadow:0 12px 30px -12px rgba(6,182,212,0.35);';
+    card.innerHTML = ''
+      + '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">'
+      + '  <img src="/studyzax-logo.jpg" alt="StudyZax Batches" style="width:48px;height:48px;border-radius:12px;object-fit:cover;border:1px solid rgba(255,255,255,0.2);">'
+      + '  <span style="padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;background:linear-gradient(135deg,#7c3aed,#06b6d4);color:#fff;">20 BATCHES • 61 TESTS</span>'
+      + '</div>'
+      + '<div>'
+      + '  <div style="font-size:17px;font-weight:800;letter-spacing:-0.01em;margin-bottom:4px;">SSC &amp; Defence Batches</div>'
+      + '  <div style="font-size:12.5px;color:#cbd5e1;line-height:1.45;">Toppers, Nirman, GK 4.0, Rakesh Yadav, Rani Mam, Aman Sir &amp; Mock Tests</div>'
+      + '</div>'
+      + '<div style="display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border-radius:12px;font-size:13px;font-weight:700;background:linear-gradient(135deg,#7c3aed,#06b6d4);color:#fff;">Open Batches Folder →</div>';
+    grid.insertBefore(card, grid.firstChild);
+  }
+  function runAll(){ hidePlatforms(); rebrandDOM(); hookGenerateKey(); injectBatchesFolder(); }
   runAll();
   new MutationObserver(runAll).observe(document.documentElement, { childList: true, subtree: true });
 })();

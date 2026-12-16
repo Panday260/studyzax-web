@@ -1,0 +1,943 @@
+{
+  "courseId": "crs_kmssiqzvw",
+  "subjects": [
+    {
+      "id": "sub_mbq3gv48v",
+      "title": "Arithmetic",
+      "chapters": [
+        {
+          "title": "Percentage",
+          "lectures": [
+            {
+              "id": "cls_q4yoxt5gt",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369874162112/6369874162112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_9uru9kd4b",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369915489112/6369915489112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_r7ob2lssu",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370178707112/6370178707112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_7vplm6flw",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370185479112/6370185479112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_wcp1pkpp3",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370220760112/6370220760112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_awrb8yc8s",
+              "title": "Class - 7",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370261856112/6370261856112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_fhjc0m0iv",
+              "title": "Class - 8",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370314563112/6370314563112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_hscf0pllx",
+              "title": "Class - 9",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370373022112/6370373022112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_r0hiuqyqj",
+              "title": "Class - 10",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370454288112/6370454288112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_mg3yo4ihm",
+              "title": "Class - 12",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370571766112/6370571766112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_n7m6gdru0",
+              "title": "Class - 13",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370622413112/6370622413112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_njtv8xruv",
+              "title": "Class - 14",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370627738112/6370627738112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_qfwgk23hf",
+              "title": "Class - 15",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370671612112/6370671612112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Compound Interest",
+          "lectures": [
+            {
+              "id": "cls_9v6klmoc6",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370733727112/6370733727112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_9gh62r3zd",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370819870112/6370819870112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_pfgt3p5a7",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370865234112/6370865234112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_xbo5qnwm6",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370913989112/6370913989112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_qqv6m2b2m",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6370964903112/6370964903112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_ig61m4gi7",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371022460112/6371022460112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Simple Interest",
+          "lectures": [
+            {
+              "id": "cls_kbv4mi0hb",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371081837112/6371081837112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_icnrqzeaa",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371172016112/6371172016112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_zlw20z0dh",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371210513112/6371210513112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_de11lb3sg",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371257360112/6371257360112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_6az5806vz",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/vod_non_drm_hls/migration/2hS50j_2n_k/2hS50j_2n_k.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_m9htficu8",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371345566112/6371345566112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Profit and Loss",
+          "lectures": [
+            {
+              "id": "cls_he8afafwn",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371393776112/6371393776112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_r7zx9i5og",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371466207112/6371466207112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_qg4km0uth",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371505471112/6371505471112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_rzvhhrmq4",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371549494112/6371549494112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_ig4cqoswz",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371592602112/6371592602112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_kyrwi2ush",
+              "title": "Class - 7",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371635865112/6371635865112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_ayjubi17s",
+              "title": "Class - 8",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371679899112/6371679899112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Ratio and Proportion",
+          "lectures": [
+            {
+              "id": "cls_n8lr7ac0j",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371746270112/6371746270112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_x9uvt1u8t",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371786200112/6371786200112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_i40gqi7on",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371821555112/6371821555112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_g4amumysp",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371864053112/6371864053112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_qd5tqlnvy",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371918799112/6371918799112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_qstmjsxun",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6371960372112/6371960372112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_oo9m5grvx",
+              "title": "Class - 7",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372016828112/6372016828112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_1j73f9998",
+              "title": "Class - 8",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372051008112/6372051008112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Mixture and Allegation",
+          "lectures": [
+            {
+              "id": "cls_bp7mieurj",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372100827112/6372100827112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_5jv32vew6",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/vod_non_drm_hls/migration/7pUzJy0voyU/7pUzJy0voyU.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_m2lw0m1d1",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372207276112/6372207276112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_htoo0kwt3",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372265600112/6372265600112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_it75fi2su",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372401642112/6372401642112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Average",
+          "lectures": [
+            {
+              "id": "cls_q42181mwm",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372455255112/6372455255112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_eslljmkvn",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372512041112/6372512041112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_tpufqvxir",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372561686112/6372561686112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_4tvou7qvf",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372616516112/6372616516112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_ccpwzboij",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372693473112/6372693473112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_66id9fkxy",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372735046112/6372735046112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Statistics",
+          "lectures": [
+            {
+              "id": "cls_5qumf88et",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372782338112/6372782338112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_qq18qgie3",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372962299112/6372962299112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_17g46jpjy",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372889901112/6372889901112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Time and Work",
+          "lectures": [
+            {
+              "id": "cls_bigofg068",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6372963872112/6372963872112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_itydio6br",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/vod_non_drm_hls/migration/RR_WA01kqTo/RR_WA01kqTo.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_w3qm6gzit",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373099625112/6373099625112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_7yodmz43p",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373163768112/6373163768112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_xhxb5yyy8",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373214106112/6373214106112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_iee4sepe9",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373377428112/6373377428112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_0gearj1bn",
+              "title": "Class - 7",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373423340112/6373423340112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_3i5d5huzi",
+              "title": "Class - 8",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373516397112/6373516397112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_c5pf7md6f",
+              "title": "Class - 9",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373517209112/6373517209112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Time Speed & Distance",
+          "lectures": [
+            {
+              "id": "cls_f7jzpn7ms",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373564428112/6373564428112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_v4qf6lsul",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373598637112/6373598637112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_3bs039moa",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373641120112/6373641120112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_136gxu4ig",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373691857112/6373691857112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_1olz5hmf4",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373772526112/6373772526112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_dl5ocn9h9",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373855076112/6373855076112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_ka1u0exoa",
+              "title": "Class - 8",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373939215112/6373939215112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_f7rb8o905",
+              "title": "Class - 9",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373936111112/6373936111112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Boat & Steam",
+          "lectures": [
+            {
+              "id": "cls_gq2uxrccx",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6373983292112/6373983292112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_m6pb0b2qo",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374043748112/6374043748112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_scc2bcvz9",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374078024112/6374078024112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "LCM and HCF",
+          "lectures": [
+            {
+              "id": "cls_cb37oi1f9",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374120620112/6374120620112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_lcj4f2ilq",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374171887112/6374171887112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_3ng78s3rn",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374224348112/6374224348112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_33nxu1ic4",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374273880112/6374273880112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_abtpp2vyb",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374343450112/6374343450112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Data Interpretation",
+          "lectures": [
+            {
+              "id": "cls_t22ystjzk",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374413751112/6374413751112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_14u85yoy9",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374508352112/6374508352112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_l8e34esye",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6374564718112/6374564718112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_xr15wantn",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/vod_non_drm_ios/4547823/1757673950_8553981195475981/1757673676222_761178489810030300_video_VOD.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    },
+    {
+      "id": "sub_knjx94lkm",
+      "title": "Advance",
+      "chapters": [
+        {
+          "title": "Decimal",
+          "lectures": [
+            {
+              "id": "cls_dxtrxtwkp",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369429041112/6369429041112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Digital Sum",
+          "lectures": [
+            {
+              "id": "cls_s8mybequt",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6350762837112/6350762837112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Arithmetic Progression",
+          "lectures": [
+            {
+              "id": "cls_s5bdfhfvz",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6368635585112/6368635585112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_zaw5cv7xb",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6368692563112/6368692563112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_ij2rjgl3z",
+              "title": "Classs - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6368744575112/6368744575112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_9buo85e8g",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6368808763112/6368808763112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Geometric Progression (GP)",
+          "lectures": [
+            {
+              "id": "cls_onftri8q3",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6368946256112/6368946256112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Unit Digit",
+          "lectures": [
+            {
+              "id": "cls_7dcoe3m5a",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6368987326112/6368987326112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Trailing Zeros",
+          "lectures": [
+            {
+              "id": "cls_htk7e4dqd",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369037583112/6369037583112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Number Of Factor",
+          "lectures": [
+            {
+              "id": "cls_d6uu9qt9m",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369081476112/6369081476112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Fraction",
+          "lectures": [
+            {
+              "id": "cls_s3uhsn0ol",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369136886112/6369136886112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_bgbeeytot",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369250298112/6369250298112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "BODMAS",
+          "lectures": [
+            {
+              "id": "cls_ycr5ec4hd",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369290196112/6369290196112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Series",
+          "lectures": [
+            {
+              "id": "cls_p793wn0b3",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369334859112/6369334859112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_p19xqpvhu",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369384017112/6369384017112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Number Of Digit",
+          "lectures": [
+            {
+              "id": "cls_cbknlrq15",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369430322112/6369430322112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_olr41hctz",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/vod_non_drm_hls/migration/6iuyOXS9-Es/6iuyOXS9-Es.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Power Surds Indices",
+          "lectures": [
+            {
+              "id": "cls_5mq57kp42",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369431991112/6369431991112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_qq58n0z1y",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369542857112/6369542857112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_fu3rq7pok",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369580640112/6369580640112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_15q6mn3bu",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369623153112/6369623153112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_mfub3bnz0",
+              "title": "Class - 5",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369666578112/6369666578112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_cy6z4cxr3",
+              "title": "Class - 6",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369711437112/6369711437112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Classification Of Number",
+          "lectures": [
+            {
+              "id": "cls_aztqncprb",
+              "title": "Class - 1",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369545359112/6369545359112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_vsg4rfc0p",
+              "title": "Class - 2",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369583396112/6369583396112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_560m7l3sh",
+              "title": "Class - 3",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369628128112/6369628128112.m3u8",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_hmk37fmgi",
+              "title": "Class - 4",
+              "url": "https://d14v4v80cpjht7.cloudfront.net/file_library/videos/migration/brightcove/6369667753112/6369667753112.m3u8",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    }
+  ]
+}

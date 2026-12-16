@@ -1,0 +1,18 @@
+{
+  "name": "EasySelection | Premium Learning",
+  "short_name": "EasySelection",
+  "description": "EasySelection Premium Learning Application",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

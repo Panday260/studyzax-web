@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060914">
+  <title>StudyZax | Batches &amp; Mock Tests</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/jpeg" href="images/studyzax-logo.jpg">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brandHomeTrigger">
+        <div class="brand-logo" id="secretLogoTap" title="StudyZax"><img src="images/studyzax-logo.jpg" alt="StudyZax"></div>
+        <div class="brand-text">
+          <strong>StudyZax</strong>
+          <small>Batches &amp; Mock Tests Hub</small>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <button type="button" class="nav-pill active" data-view="batches">📚 Batches</button>
+        <button type="button" class="nav-pill" data-view="tests">📝 Mock Tests</button>
+        <button type="button" class="nav-pill" data-view="bookmarks">★ Saved</button>
+        <button type="button" class="nav-pill" data-view="search">🔍 Search</button>
+        <button type="button" class="nav-pill hidden" id="desktopAdminNav" data-view="admin">⚙️ Admin</button>
+      </nav>
+
+      <div class="header-right">
+        <a href="/" class="btn btn-sm btn-ghost">← StudyZax Home</a>
+        <div id="accessBadge" class="status-badge">✦ UNLOCKED</div>
+        <button type="button" id="exitAdminBtn" class="btn btn-sm btn-danger hidden">Exit Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+
+    <!-- VIEW: BATCHES -->
+    <section id="view-batches" class="view-panel active">
+      <div class="glass-card hero-card">
+        <div class="hero-copy">
+          <span class="hero-tag">StudyZax • Free &amp; Open Access</span>
+          <h1>Learn Smarter with Structured Batches, Video Classes &amp; Mock Tests</h1>
+          <p>Stream HD classes, download chapter PDFs &amp; practice sheets, track completion with progress rings, and attempt full mock tests.</p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-box"><strong id="statCourses">-</strong><span>Batches</span></div>
+          <div class="metric-box"><strong id="statLectures">-</strong><span>Lectures</span></div>
+          <div class="metric-box"><strong id="statTests">-</strong><span>Mock Tests</span></div>
+        </div>
+      </div>
+
+      <div id="continueBanner" class="glass-card continue-card hidden"></div>
+
+      <div class="toolbar">
+        <div class="chip-row" id="batchCategoryChips"></div>
+      </div>
+
+      <div id="coursesGrid" class="courses-grid"></div>
+    </section>
+
+    <!-- VIEW: COURSE / CHAPTERS DETAIL -->
+    <section id="view-course-detail" class="view-panel">
+      <div class="detail-topbar">
+        <button type="button" id="backFromDetailBtn" class="btn btn-ghost btn-sm">← All Batches</button>
+        <div id="detailSubjectBanner" class="glass-card" style="padding:12px 16px; display:flex; align-items:center; gap:14px; flex:1 1 260px; justify-content:space-between;"></div>
+      </div>
+
+      <div id="subjectPills" class="subject-pills"></div>
+
+      <div class="toolbar">
+        <input type="search" id="chapterSearchInput" class="input" placeholder="Filter chapters or lecture titles inside this batch..." aria-label="Filter lectures">
+      </div>
+
+      <div id="chaptersContainer" class="chapters-list"></div>
+    </section>
+
+    <!-- VIEW: MOCK TESTS -->
+    <section id="view-tests" class="view-panel">
+      <div class="detail-topbar">
+        <div>
+          <h2 id="testsHeading" style="margin:0 0 4px;">Mock Test Series</h2>
+          <p class="course-sub" id="testsSubHeading">Choose a subject folder to begin practicing.</p>
+        </div>
+        <button type="button" id="backToTestFoldersBtn" class="btn btn-ghost btn-sm hidden">← All Test Folders</button>
+      </div>
+      <div id="testsContainer" class="tests-grid"></div>
+    </section>
+
+    <!-- VIEW: BOOKMARKS / SAVED LECTURES -->
+    <section id="view-bookmarks" class="view-panel">
+      <div class="detail-topbar">
+        <div>
+          <h2 style="margin:0 0 4px;">★ Saved Lectures</h2>
+          <p class="course-sub">Quick revision list for classes you starred.</p>
+        </div>
+      </div>
+      <div id="bookmarksContainer" class="chapters-list"></div>
+    </section>
+
+    <!-- VIEW: GLOBAL SEARCH -->
+    <section id="view-search" class="view-panel">
+      <div class="detail-topbar">
+        <div style="width:100%;">
+          <h2 style="margin:0 0 8px;">🔍 Search Across All Batches &amp; Tests</h2>
+          <input type="search" id="globalSearchInput" class="input" placeholder="Search any topic, teacher, lecture, or mock test (e.g. Polity, Tense, Syllogism)..." aria-label="Global search">
+        </div>
+      </div>
+      <div id="globalSearchResults" class="chapters-list"></div>
+    </section>
+
+    <!-- VIEW: ADMIN STUDIO -->
+    <section id="view-admin" class="view-panel">
+      <div class="detail-topbar">
+        <div>
+          <h2 style="margin:0 0 4px;">⚙️ EasySelection Admin Studio</h2>
+          <p class="course-sub">Add new batches, lectures, or tests locally and export modular JSON files for Vercel.</p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" id="exportCatalogBtn" class="btn btn-primary btn-sm">⬇ Export catalog.json</button>
+          <button type="button" id="exportTestsBtn" class="btn btn-ghost btn-sm">⬇ Export tests.json</button>
+          <button type="button" id="resetCustomAdminBtn" class="btn btn-danger btn-sm">Reset Local Edits</button>
+        </div>
+      </div>
+
+      <div class="admin-grid">
+        <form id="adminMonetizationForm" class="glass-card admin-card form-stack">
+          <h3>💰 Earning &amp; 24h Pass Settings</h3>
+          <label class="switch-row">
+            <span>Enable Global 24h Pass Lock</span>
+            <input type="checkbox" id="setMonetizationEnabled" style="width:18px; height:18px; accent-color:var(--indigo);">
+          </label>
+          <label class="field">
+            <span>Your Shortlink URL (AroLinks, GPLinks, ShrinkMe)</span>
+            <input type="url" id="setAdLinkInput" class="input" placeholder="https://arolinks.com/YourLink">
+          </label>
+          <label class="field">
+            <span>Pass Duration (Hours)</span>
+            <input type="number" id="setPassHoursInput" class="input" min="1" max="168" value="24">
+          </label>
+          <div class="dest-helper">
+            <div>Shortener me <strong>Destination URL</strong> yeh rakhein:</div>
+            <code id="destinationUrlPreview" style="color:var(--cyan);"></code>
+            <div style="margin-top:8px;">
+              <button type="button" id="copyDestUrlBtn" class="btn btn-ghost btn-sm">📋 Copy Destination URL</button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Save Monetization Settings</button>
+        </form>
+
+        <form id="adminAddCourseForm" class="glass-card admin-card form-stack">
+          <h3>+ Add New Batch</h3>
+          <label class="field"><span>Batch Title</span><input name="title" required class="input" placeholder="e.g. SSC CGL Target 2027"></label>
+          <label class="field"><span>Subtitle</span><input name="subtitle" class="input" placeholder="e.g. Maths + Reasoning + GS"></label>
+          <label class="field"><span>Category Tag</span><input name="tag" class="input" value="Special Batch"></label>
+          <label class="field"><span>Thumbnail Path / URL</span><input name="thumb" class="input" value="images/screenshot2.png"></label>
+          <button type="submit" class="btn btn-primary">Save Batch</button>
+        </form>
+
+        <form id="adminAddLectureForm" class="glass-card admin-card form-stack">
+          <h3>+ Add Lecture to Batch</h3>
+          <label class="field"><span>Select Batch</span><select name="courseId" id="adminLectureCourse" class="input" required></select></label>
+          <label class="field"><span>Chapter Title</span><input name="chapter" required class="input" placeholder="e.g. Chapter 1: Introduction"></label>
+          <label class="field"><span>Lecture Title</span><input name="title" required class="input" placeholder="e.g. Class 1"></label>
+          <label class="field"><span>Video URL (MP4 / M3U8 / Drive / Embed)</span><input name="url" required class="input" placeholder="https://..."></label>
+          <label class="field"><span>Notes PDF URL (Optional)</span><input name="notesUrl" class="input" placeholder="https://drive.google.com/..."></label>
+          <button type="submit" class="btn btn-primary">Add Lecture</button>
+        </form>
+
+        <form id="adminAddTestForm" class="glass-card admin-card form-stack">
+          <h3>+ Add Mock Test</h3>
+          <label class="field"><span>Test Folder</span><select name="subjectId" id="adminTestFolder" class="input" required></select></label>
+          <label class="field"><span>Test Title</span><input name="title" required class="input" placeholder="e.g. Polity Mock Test 24"></label>
+          <label class="field"><span>Test Link / Path</span><input name="link" required class="input" placeholder="/test/polity/mock-1.html"></label>
+          <label class="field"><span>Date Label</span><input name="date" class="input" value="2026-11-25"></label>
+          <button type="submit" class="btn btn-primary">Add Mock Test</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button type="button" class="bnav-btn active" data-view="batches"><span>📚</span><span>Batches</span></button>
+    <button type="button" class="bnav-btn" data-view="tests"><span>📝</span><span>Tests</span></button>
+    <button type="button" class="bnav-btn" data-view="bookmarks"><span>★</span><span>Saved</span></button>
+    <button type="button" class="bnav-btn" data-view="search"><span>🔍</span><span>Search</span></button>
+    <button type="button" class="bnav-btn hidden" id="mobileAdminNav" data-view="admin"><span>⚙️</span><span>Admin</span></button>
+  </nav>
+
+  <!-- VIDEO PLAYER DIALOG -->
+  <dialog id="videoDialog" class="modal modal-lg">
+    <div class="modal-head">
+      <div>
+        <span class="hero-tag" id="playerBadge">HD STREAM</span>
+        <h2 id="playerTitle" style="margin-top:4px;">Video Lecture</h2>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <button type="button" id="playerBookmarkBtn" class="btn btn-ghost btn-sm">☆ Save</button>
+        <button type="button" id="playerCompleteBtn" class="btn btn-emerald btn-sm">✓ Mark Done</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-dialog="videoDialog" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div id="playerStage" class="player-stage"></div>
+      <div class="player-controls-bar">
+        <div class="player-selects hidden" id="hlsControls">
+          <select id="hlsQualitySelect" class="mini-select" aria-label="Video quality">
+            <option value="-1">Quality: Auto</option>
+          </select>
+          <select id="playbackSpeedSelect" class="mini-select" aria-label="Playback speed">
+            <option value="1">Speed: 1x</option>
+            <option value="1.25">Speed: 1.25x</option>
+            <option value="1.5">Speed: 1.5x</option>
+            <option value="1.75">Speed: 1.75x</option>
+            <option value="2">Speed: 2x</option>
+          </select>
+        </div>
+        <a id="playerExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Open External ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SHEETS / PDF RESOURCES DIALOG -->
+  <dialog id="sheetsDialog" class="modal">
+    <div class="modal-head">
+      <h2 id="sheetsModalTitle">Chapter PDFs &amp; Sheets</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-close-dialog="sheetsDialog" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div id="sheetsModalBody" class="sheets-stack"></div>
+    </div>
+  </dialog>
+
+  <!-- GLOBAL 24-HOUR PASS UNLOCK DIALOG -->
+  <dialog id="passUnlockDialog" class="modal">
+    <div class="modal-head">
+      <h2>🔓 24-Hour All-Access Free Pass</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-close-dialog="passUnlockDialog" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0; color:var(--muted); font-size:14px;">
+        Ek chhota sa link verification complete karein aur poore <strong>EasySelection</strong> portal ka 24 ghante ka access bilkul free paayein!
+      </p>
+      <ul class="unlock-perks">
+        <li><span style="color:var(--emerald);">✓</span><span><strong>All 5 Batches</strong> (531+ HD Video Lectures) unlocked</span></li>
+        <li><span style="color:var(--emerald);">✓</span><span><strong>All PDFs &amp; Practice Sheets</strong> unlocked</span></li>
+        <li><span style="color:var(--emerald);">✓</span><span><strong>All 55 Mock Tests</strong> (Polity, Economy, Maths) unlocked</span></li>
+      </ul>
+      <button type="button" id="confirmGlobalUnlockBtn" class="btn btn-primary" style="width:100%; padding:13px;">
+        🚀 Activate 24h Free Pass →
+      </button>
+      <div id="demoUnlockWrap" class="hidden" style="margin-top:12px; padding:12px; border-radius:12px; background:rgba(245,158,11,0.12); border:1px solid rgba(245,158,11,0.3); font-size:12.5px;">
+        <div style="color:#fcd34d; font-weight:700; margin-bottom:6px;">⚠️ Shortlink Placeholder Active</div>
+        <div style="color:var(--muted); margin-bottom:8px;">Apna real AroLinks/GPLinks URL Admin Studio me set karein. Tab tak testing ke liye demo preview unlock use kar sakte hain:</div>
+        <button type="button" id="demoGlobalUnlockBtn" class="btn btn-emerald btn-sm" style="width:100%;">✨ Test 24h Pass (Demo Preview)</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SECRET ADMIN LOGIN DIALOG -->
+  <dialog id="adminLoginDialog" class="modal">
+    <div class="modal-head">
+      <h2>🛡️ Admin Studio Access</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-close-dialog="adminLoginDialog" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <form id="adminLoginForm" class="form-stack">
+        <label class="field">
+          <span>Admin Password</span>
+          <input type="password" id="adminPassField" class="input" required placeholder="Enter password">
+        </label>
+        <div id="adminLoginErr" class="hidden" style="color:var(--danger); font-size:13px; font-weight:600;"></div>
+        <button type="submit" class="btn btn-primary">Unlock Admin Studio</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

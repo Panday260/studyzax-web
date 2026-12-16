@@ -1,0 +1,797 @@
+{
+  "courseId": "crs_cpzafajhl",
+  "subjects": [
+    {
+      "id": "sub_wz0jkyjc5",
+      "title": "Arithmetic",
+      "chapters": [
+        {
+          "title": "Strategy",
+          "sheets": [],
+          "lectures": [
+            {
+              "id": "cls_mt0r3c0xw",
+              "title": "Strategy",
+              "url": "https://player.mediadelivery.net/play/808439/697599f8-aff7-4263-93aa-b5051227cafc",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_ad3BllkrKMYVaKIHAAX_aZbmtj5x7WP/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Calculation Booster",
+          "sheets": [],
+          "lectures": [
+            {
+              "id": "cls_ag7u1jua2",
+              "title": "CALCULATION BOOSTER - 1",
+              "url": "https://player.mediadelivery.net/play/808439/06f8d5b2-512e-475b-9e70-c26d403fd6cb",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1cOCx47FoYo9_djNqKq-HRISNFUoptHA9/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_bgf247hl5",
+              "title": "CALCULATION BOOSTER - 2",
+              "url": "https://player.mediadelivery.net/play/808439/d8ed0466-139c-43c0-8f7c-21b8639e0389",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1KjqLtoe9WudTT2cEBcu2qLFDp6RgM6v0/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_kmnk6rlhh",
+              "title": "CALCULATION BOOSTER - 3",
+              "url": "https://player.mediadelivery.net/play/808439/63033749-e408-4649-a201-5b6088973210",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Fv2pCqWspiLZHPakqB4z21tkj7zSvalh/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Percentage",
+          "sheets": [
+            {
+              "title": "Hindi",
+              "url": "https://drive.google.com/file/d/1fYJoEoroA1aOpYUCU4mBjkug_dCmZS3-/view?usp=sharing"
+            },
+            {
+              "title": "English",
+              "url": "https://drive.google.com/file/d/1b6_nOna6AAoDCl4oFXPPrQNUspdg9p58/view?usp=sharing"
+            },
+            {
+              "title": "Digital Notes",
+              "url": "https://drive.google.com/file/d/1BxD7wa3QGxtu3r00LLQjiETcdiRltUAI/view?usp=sharing"
+            }
+          ],
+          "lectures": [
+            {
+              "id": "cls_vz205mot2",
+              "title": "PERCENTAGE - 1",
+              "url": "https://player.mediadelivery.net/play/808439/ea76598a-61b6-4ce6-9df7-d3d7f9325c1c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/195SzCSXgZ0yKEMXQPGF1UrkeBRp75DFS/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_g8rcwjdgk",
+              "title": "PERCENTAGE - 2",
+              "url": "https://player.mediadelivery.net/play/808439/0d3eecac-507a-4653-8b60-743e737ec94d",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1Kvn2_4jqfqu7aroNN49Bsausptrqjg4V/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_fihdito0v",
+              "title": "PERCENTAGE - 3",
+              "url": "https://player.mediadelivery.net/play/808439/be9ca0e4-d7af-4965-be51-a96d1b77dad1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1iT3W1A8uJ1m8wuCKpyAza6JJLdX7gl75/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_9ao6w41b0",
+              "title": "PERCENTAGE - 4",
+              "url": "https://player.mediadelivery.net/play/808439/14372554-9e97-4fb4-a462-b4e61d8e31f7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1YYJRaG3tT3X2fmHqO9mV1ceVSlsMnby6/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_fcwrtlrmx",
+              "title": "PERCENTAGE - 5",
+              "url": "https://player.mediadelivery.net/play/808439/19b9c26d-66c3-4f1d-84e5-347adfd02c63",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1GH7YLr-GvOM2QTFB7e4mBVlooowvYD4W/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_lapck3wxp",
+              "title": "PERCENTAGE - 6",
+              "url": "https://player.mediadelivery.net/play/808439/31fe1ead-a3e1-49fe-9eb6-6995a133e21d",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1KI5beqi-SkNGOoZym0IBSyALEVYO1L1u/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_bmp22qrbc",
+              "title": "PERCENTAGE - 7",
+              "url": "https://player.mediadelivery.net/play/808439/682994eb-8466-49f6-93b8-96c553de9e0b",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/11RcgE9zjUtbQCXsa6l071HiYBgIkjlb7/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_fx4csyfy9",
+              "title": "PERCENTAGE - 8",
+              "url": "https://player.mediadelivery.net/play/808439/946a1d7c-cf07-4240-be24-6a384dd006f3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/17A-yWV0xopHZLT_JXW1cWfm0b8DIBtvu/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_rwmzehxre",
+              "title": "PERCENTAGE - 9",
+              "url": "https://player.mediadelivery.net/play/808439/268cd0cd-474e-4482-82b8-574c284d211d",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1jHAWmh06jfK8JINWYJEyn-RMAIBcER10/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_lzlhddoix",
+              "title": "PERCENTAGE - 10",
+              "url": "https://player.mediadelivery.net/play/808439/3bd118d8-9086-4ef5-84ff-3b9c61124acb",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1BWbCkgTCWm9q6V15-sxpxFvNiE1My_36/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_b063ec0hb",
+              "title": "PERCENTAGE - 11",
+              "url": "https://player.mediadelivery.net/play/808439/7c3ba44a-1869-4764-984b-05514eb41382",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ZjHPLbUIJmwuQGYFHunHaPOSW_81zZlD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_b0zubcggh",
+              "title": "PERCENTAGE - 12",
+              "url": "https://player.mediadelivery.net/play/808439/6a6432b6-f4f8-42e2-80f6-1e33df3eba8e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1wE8SKaEVjOJstE05ZrzFzXvqd6-7fv03/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ratio & Proportion",
+          "sheets": [
+            {
+              "title": "Hindi",
+              "url": "https://drive.google.com/file/d/1JiSLJiVpfp9-6C97kWBb01vruVHYCxH3/view?usp=sharing"
+            },
+            {
+              "title": "English",
+              "url": "https://drive.google.com/file/d/1nBEMgiz2NCV3Hkqsi_XckofZg6u99ksY/view?usp=sharing"
+            },
+            {
+              "title": "Digital Notes",
+              "url": "https://drive.google.com/file/d/169VshTUcFSEZu4J3NgXpNHzhcPPfcu3H/view?usp=sharing"
+            }
+          ],
+          "lectures": [
+            {
+              "id": "cls_uqabw90rr",
+              "title": "RATIO & PROPORTION - 1",
+              "url": "https://player.mediadelivery.net/play/808439/853db18a-957a-4664-90b3-74d217ac8c91",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1y7DGOmlBY9wUVDlViCGLO_yLXvl2_gso/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_71f36f4t7",
+              "title": "RATIO & PROPORTION - 2",
+              "url": "https://player.mediadelivery.net/play/808439/ac9aeb58-7118-449f-98b9-308ed89df0ff",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1DHosSull3qWXq3GYGr5xf6-naLEeNXrS/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_clx566q7z",
+              "title": "RATIO & PROPORTION - 3",
+              "url": "https://player.mediadelivery.net/play/808439/8e6d97a0-6ea8-482a-a42a-4172b6aee624",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1GYsU8w5d_KpttIOJ6MtXkq3169Q1foaG/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_wa5q4pkpc",
+              "title": "RATIO & PROPORTION - 4",
+              "url": "https://player.mediadelivery.net/play/808439/e98ca46a-80cd-45b5-afc5-06136194d091",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1NvwALVJeG2gNNuNtgk06evQy1V-_DjQC/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_cd7rhqlk9",
+              "title": "RATIO & PROPORTION - 5",
+              "url": "https://player.mediadelivery.net/play/808439/7cb99652-2adc-4923-b03a-ce184381246e",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1VruXx_Rr7WeUe_w3RHdLBZrLwjF-MZTB/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_s96edc2iv",
+              "title": "RATIO & PROPORTION - 6",
+              "url": "https://player.mediadelivery.net/play/808439/7585bd68-374a-445c-b64f-8514950d18b2",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1rN1PYux7SNxbVDYNcP6BVfqBleDKfrkF/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Simple Interest",
+          "sheets": [
+            {
+              "title": "Hindi",
+              "url": "https://drive.google.com/file/d/1Gs9HCIIA68m0p_-SQnX0R-nir_X91EYy/view?usp=sharing"
+            },
+            {
+              "title": "English",
+              "url": "https://drive.google.com/file/d/1QBjV4ZYz2qdTeDG4Hgm-k43Mxhv4V47m/view?usp=sharing"
+            },
+            {
+              "title": "Digital Notes",
+              "url": "https://drive.google.com/file/d/1kH1BGNsQlrLz8iWcH56REdZBPxzGPJdM/view?usp=sharing"
+            }
+          ],
+          "lectures": [
+            {
+              "id": "cls_qhq4vuxcw",
+              "title": "SIMPLE INTEREST - 1",
+              "url": "https://player.mediadelivery.net/play/808439/95aa2bb8-1865-4669-b13f-4ca1d36618a6",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1IAwGt3d1INNmW-HBVWhqGBGRBJ3OtnQD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_q2w4bqaj9",
+              "title": "SIMPLE INTEREST - 2",
+              "url": "https://player.mediadelivery.net/play/808439/ecb96049-b270-4352-8011-a1f51814eeb7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1b1sEojgxi01dvkc50f_wE1aC13DHf8qK/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_090wgwx4k",
+              "title": "SIMPLE INTEREST - 3",
+              "url": "https://player.mediadelivery.net/play/808439/64b5d237-7ce1-4890-a41f-88cfe73df8d3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1k1us8McJE5HIbs0U8gpv7roRf6Z7j5it/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_okfvzn993",
+              "title": "SIMPLE INTEREST - 4",
+              "url": "https://player.mediadelivery.net/play/808439/ddc01ece-113b-4065-a9e6-db40d4d94d35",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1UeDsmMRXb2AOyixd8zvngDJC0cCRuriS/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_743p8tva9",
+              "title": "SIMPLE INTEREST - 5",
+              "url": "https://player.mediadelivery.net/play/808439/45187232-6e71-4f9c-a886-91974bb0a7ec",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1_1acp9glnFL2fU00Dh0hKEyRUj6Y7LTV/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Compound Interest",
+          "sheets": [
+            {
+              "title": "Hindi",
+              "url": "https://drive.google.com/file/d/1hmye7Nmx784MpShLmeczg_YmPV0M6wbm/view?usp=sharing"
+            },
+            {
+              "title": "English",
+              "url": "https://drive.google.com/file/d/17bnI2uAAmr2F95RgN5OK4JalLnMe0-gd/view?usp=sharing"
+            },
+            {
+              "title": "Digital Notes",
+              "url": "https://drive.google.com/file/d/12MG9TaH4wQmDXFPFCL91qElatPWp26M2/view?usp=sharing"
+            }
+          ],
+          "lectures": [
+            {
+              "id": "cls_i5h0m2vel",
+              "title": "COMPOUND INTEREST - 1",
+              "url": "https://player.mediadelivery.net/play/808439/b62c1026-78c0-4ce7-be56-95840fed787c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1o_cD3cSzSXt90tsga3L7Pcmx05rOVPbe/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_u5ay72k76",
+              "title": "COMPOUND INTEREST - 2",
+              "url": "https://player.mediadelivery.net/play/808439/5f50f7cf-e1f2-44f3-be0c-bd306e22e8a7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1cfAskI9ktPR6I0UA-K7YPBJ85dcDkMT7/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_el97w3z9a",
+              "title": "COMPOUND INTEREST - 3",
+              "url": "https://player.mediadelivery.net/play/808439/4d89da84-8c36-4bf5-9c90-7c53661064b1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/16_kf8Y6eHp3VpXuthVIoF-s-7jbrCXJn/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_fo6pwgdef",
+              "title": "COMPOUND INTEREST - 4",
+              "url": "https://player.mediadelivery.net/play/808439/b02029b5-f81b-4762-b992-3cb9aa943c1a",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1pr7KxPxccag-LX2ePmVS_xaes5HwntcD/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_lh8qh0guq",
+              "title": "COMPOUND INTEREST - 5",
+              "url": "https://player.mediadelivery.net/play/808439/54fc0ae9-8adb-4bc9-ab61-22ad27f886b3",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1mj-sY-mCSHYyl9F11-mlIGnluegs3zxx/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_cy41sinpe",
+              "title": "COMPOUND INTEREST - 6",
+              "url": "https://player.mediadelivery.net/play/808439/21098358-baf7-4802-b61a-ca344b27f989",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1dt3mKIttC0-_ofCRZn6tT7QT2il_r1DS/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Installment",
+          "sheets": [
+            {
+              "title": "Hindi",
+              "url": "https://drive.google.com/file/d/1MY4vNEv2jewWqU8FBRnqJbTLzGf5zV2G/view?usp=sharing"
+            },
+            {
+              "title": "English",
+              "url": "https://drive.google.com/file/d/1W5aT9Yrf97nSC9Kh6c-bWdwG0_TD23v3/view?usp=sharing"
+            },
+            {
+              "title": "Digital Notes",
+              "url": "https://drive.google.com/file/d/1a18w46BNdu6SwcLb0U5xXAvMAzcHLflA/view?usp=sharing"
+            }
+          ],
+          "lectures": [
+            {
+              "id": "cls_r4tiwvaxc",
+              "title": "INSTALLMENT - 1",
+              "url": "https://player.mediadelivery.net/play/808439/527f18d7-5db1-451b-8894-4776f15c9e06",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1CqMaANvWbpqyZceXAHky83oeE3Hkg02Q/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_kwggdcwhy",
+              "title": "INSTALLMENT - 2",
+              "url": "https://player.mediadelivery.net/play/808439/7ed9b224-2dcc-4cab-aeb8-33936c4d08d7",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/15363uaHUapEiiFfDSwcMZWP_KzOG-beu/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Profit & Loss",
+          "sheets": [
+            {
+              "title": "Hindi",
+              "url": "https://drive.google.com/file/d/1MoCxlKw4XXeTSkgukHtch-KJ5FMTcBL9/view?usp=sharing"
+            },
+            {
+              "title": "English",
+              "url": "https://drive.google.com/file/d/1J3aMCNsmU0d_Um1Kyp3QNVhilZtAtFqR/view?usp=sharing"
+            },
+            {
+              "title": "Digital Notes",
+              "url": "https://drive.google.com/file/d/169VshTUcFSEZu4J3NgXpNHzhcPPfcu3H/view?usp=sharing"
+            }
+          ],
+          "lectures": [
+            {
+              "id": "cls_d7t9ijcp8",
+              "title": "Profit & Loss - 1",
+              "url": "https://player.mediadelivery.net/play/808439/34c1620c-8fc3-46ee-baf9-b3feba1e9325",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1CZyvswPg5eEZS5yVYYHYLqbm5CBIOCij/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_3o7noy0ta",
+              "title": "Profit & Loss - 2",
+              "url": "https://player.mediadelivery.net/play/808439/50672264-7d53-4d27-94cf-56cd3ba21c73",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1N8kFMXWj8HJfd01r_Wf5hb5sLczbhvYd/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_pe50fbk9e",
+              "title": "Profit & Loss - 3",
+              "url": "https://player.mediadelivery.net/play/808439/7ab03b1b-f14c-4a7a-a264-14a29a2d072c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1UteE6F9zh9tAIm5DjLhhkQGu8JBKNn4i/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_wck7ib51q",
+              "title": "Profit & Loss - 4",
+              "url": "https://player.mediadelivery.net/play/808439/467e8325-00a9-4eb5-89a8-4648a378232b",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1z3e1bWRNHJ3F41l0YyNUy9mRoOlES9ht/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_q6ir7t2gk",
+              "title": "Profit & Loss - 5",
+              "url": "https://player.mediadelivery.net/play/808439/3b660e61-8133-4bec-a4c2-dbce4ca51097",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1C7EnFBmtM4w8dLuqs0w757Va8XNooT8Q/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_awwypt3xn",
+              "title": "Profit & Loss - 6",
+              "url": "https://player.mediadelivery.net/play/808439/a21e8ffb-3292-4fb3-ad88-e43da4e1e1ed",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ueFKd7bD0rF_ZAjqwwm5mTAG-zzm8yXr/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discount",
+          "sheets": [
+            {
+              "title": "Digital notes",
+              "url": "https://drive.google.com/file/d/1IMfcGJjEicORKvCb2beuXAF1OhB_8tKK/view?usp=sharing"
+            },
+            {
+              "title": "Practice Hindi",
+              "url": "https://drive.google.com/file/d/1HyNeoC-4NvIpDtno4lM-ZZMWSrB_168p/view?usp=sharing"
+            },
+            {
+              "title": "Practice English",
+              "url": "https://drive.google.com/file/d/1X7BafnNE9uwbRzkbVkDA80BWhNjl1ACS/view?usp=sharing"
+            }
+          ],
+          "lectures": [
+            {
+              "id": "cls_qy93lntyi",
+              "title": "Class - 1",
+              "url": "https://player.mediadelivery.net/play/808439/b451be4d-87c6-4a9b-98f7-828f99d68fa4",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/18AjGzlU_eoV2g4c4gHvHG09tILU6Ke_D/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_gcf0wzem4",
+              "title": "Class - 2",
+              "url": "https://player.mediadelivery.net/play/808439/9669e8b7-9877-43b5-a8bf-e3a702f28dc1",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1RQH5Ggd3PLxAlc4pO7WTdgTbdvMBOOaY/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_g0h1bsd7l",
+              "title": "Class - 3",
+              "url": "https://player.mediadelivery.net/play/808439/49ddfe9f-477e-464c-b43c-fe4be974bec7?token=6b84928589c43da6fe45bdf462e2c19ad319955f0e3864bdee75db2ad9679fe9&expires=1795765045",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/16QlwZLHBQFjBhPsQBqPRQKvyKHn0lVCK/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_r5780dpgz",
+              "title": "Class - 4",
+              "url": "https://player.mediadelivery.net/play/808439/c52373dd-7128-46df-af8d-52319607828e?token=a8f8934f2f9bf624493db5e2e3869a98219080a74201bb9581ccd45cee437643&expires=1795853896",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1cpD9Jjha-9kkh3c3cEI1L6mjR8OuDGjB/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_lu0ipxuud",
+              "title": "Class - 5",
+              "url": "https://player.mediadelivery.net/play/808439/3b6c8735-9aaa-4880-90fa-497a81f201be?token=1bd16be5c6323ce5528e66f8cb8083fe8851863b5ba2f34b36e03932d612bf5d&expires=1795884157",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1IXnmMeLkx24W8v5HZQKWsnjvzx0_WKLh/view?usp=sharing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Partnership",
+          "lectures": [
+            {
+              "id": "cls_qgaqm5jjt",
+              "title": "Class - 1",
+              "url": "https://transcoded-videos-v2.classx.co.in/videos/parmaracademy-data/4917416-1796732677/hls-cc8a03/480p/master-6992432.400265833.m3u8?bitrate=720",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_54t7wuclc",
+              "title": "Class - 2",
+              "url": "https://transcoded-videos-v2.classx.co.in/videos/parmaracademy-data/4924094-1796812400/hls-8a859c/480p/master-8553804.187824624.m3u8?bitrate=720",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/11T0EMiS9mJJmd8k7QlwVe2QvplZdqA6P/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": [
+            {
+              "title": "CONCEPT",
+              "url": "https://drive.google.com/file/d/1JyfTz_9E2fkXDlKdq19vy8fD-kNmiFsN/view?usp=sharing"
+            }
+          ]
+        },
+        {
+          "title": "Number System",
+          "lectures": [
+            {
+              "id": "cls_a2fvokbgi",
+              "title": "Class - 1",
+              "url": "https://transcoded-videos-v2.classx.co.in/videos/parmaracademy-data/4932334-1796902771/hls-74d9a6/480p/master-1949671.780253588.m3u8?bitrate=720",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1CLWYWfejHWwIRR9b_gwYPxrWqE6XPr2w/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_zz7m5e3mi",
+              "title": "Class - 2",
+              "url": "https://transcoded-videos-v2.classx.co.in/videos/parmaracademy-data/4938892-1796989545/hls-0a3693/480p/master-5116500.910234095.m3u8?bitrate=720",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1xZHBtDQtDlFCtg5z_EARhPL78oRkS77k/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_how1pv2ru",
+              "title": "Class - 3",
+              "url": "https://transcoded-videos-v2.classx.co.in/videos/parmaracademy-data/4950709-1797236670/hls-aaf7a4/480p/master-2801308.867388983.m3u8?bitrate=720",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1LnqwsNC_TyKzot-_gXxZRTaw6eVM_0RU/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_m1bqcc06e",
+              "title": "Class - 4",
+              "url": "https://transcoded-videos-v2.classx.co.in/videos/parmaracademy-data/4955123-1797308324/hls-4646bb/480p/master-2748357.2380601284.m3u8?bitrate=720",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1W-ABWPThQj0pzJWVe9O2QyPsQ8PlNQdf/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    },
+    {
+      "id": "sub_advance_maths",
+      "title": "Advance Maths",
+      "chapters": []
+    }
+  ]
+}

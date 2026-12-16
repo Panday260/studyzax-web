@@ -1,0 +1,176 @@
+{
+  "courseId": "crs_rb6w0p922",
+  "subjects": [
+    {
+      "id": "sub_yx5taxcb4",
+      "title": "Arithmetic",
+      "chapters": [
+        {
+          "title": "CALCULATION NICHOD",
+          "lectures": [
+            {
+              "id": "cls_uwc5vopqd",
+              "title": "Class - 1",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0d5302e446ffa68263fd4c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/168TY3ZbTMDS-vHZcTr5OEwEul8r4gCqa/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_1lal3dr5h",
+              "title": "Class - 2",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0d57a0e446ffa68263fd71",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1OFO0SC65d_e9BCqKf4y629rYmwyHdGaw/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_qdbbk72f3",
+              "title": "Class - 3",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0d57a1e446ffa68263fd75",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1TkOoc5kEggpsQ7IJvprM3JHjS2CkoXmb/view?usp=sharing"
+                }
+              ]
+            }
+          ],
+          "sheets": []
+        },
+        {
+          "title": "Percentage",
+          "lectures": [
+            {
+              "id": "cls_hznzpqg61",
+              "title": "Class - 1",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0d57a0e446ffa68263fd70",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1NAWp3E3cFe6CvuVS0bbyTGZ_GLwOldP8/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_sk5twds03",
+              "title": "Class - 2",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0d57a0e446ffa68263fd72",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1bHBrwcxTTmV3B0dXE1_0U2pENJv3ZXX5/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_trsrwu1n9",
+              "title": "Class - 3",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0d57a1e446ffa68263fd78",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1oJT1bxLJ4b5J74XEuSOeEwvUFRDhKl9e/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_4nonzspnh",
+              "title": "Class - 4",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0d57a1e446ffa68263fd74",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1bpeiq2rGP8aLYzgrWO5hFVU_c5F5MTME/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_m4uuu8qjf",
+              "title": "Class - 5",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b0fb6f97eff07809d90a9ca",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_02yka8jmk",
+              "title": "Class - 6",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b193bb4caa4330e3e377632",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1uz3NeW7dwB9wa0F-O5PSJgEjSs--9SX3/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_068ftqdds",
+              "title": "Class - 7",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b193bb4caa4330e3e377630",
+              "type": "iframe",
+              "notes": []
+            },
+            {
+              "id": "cls_9znvvli2c",
+              "title": "Class - 8",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b193bb4caa4330e3e377631",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1SBELFW8bsXNiAJ32Hu43UzG0lkEJpf5S/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_cx2yv88pe",
+              "title": "Class - 9",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b193bb4caa4330e3e37762f",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1g7h1vv4VYttjYRfAvq69XXMnJSC8eLWX/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_yh3go9tq2",
+              "title": "Class - 10",
+              "url": "https://publicbotshub.blogspot.com/p/file-stream-bot.html?dl=6b1a70df2dc4bb74c10fc05c",
+              "type": "iframe",
+              "notes": [
+                {
+                  "title": "Class Notes PDF",
+                  "url": "https://drive.google.com/file/d/1ey612vWPToaI4HaKVmjjpuM7NY_EqdzO/view?usp=sharing"
+                }
+              ]
+            },
+            {
+              "id": "cls_8fbvcfvcl",
+              "title": "Class - 11",
+              "url": "https://fs1icy-violet-46552000-43c2065b6d0c.herokuapp.com/dl/6b1e49d99637593c242c556c",
+              "type": "iframe",
+              "notes": []
+            }
+          ],
+          "sheets": []
+        }
+      ]
+    }
+  ]
+}
